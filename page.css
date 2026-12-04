@@ -378,3 +378,7 @@ tr:last-child td {
         font-size: 2.25rem;
     }
 }
+
+.highlight details { margin: 0.5rem 0; }
+.highlight summary { cursor: pointer; font-weight: 600; }
+.highlight details p { margin: 0.25rem 0 0 1rem; }
