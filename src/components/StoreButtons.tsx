@@ -11,8 +11,8 @@ function getTrackingUrls() {
     ? localStorage.getItem('flamingua_source') || 'direct'
     : 'direct'
 
-  // Apple uses ct= for campaign tracking (shows in App Store Connect → Analytics → Campaigns)
-  const appleUrl = `${APPLE_BASE_URL}?ct=${source}&mt=8`
+  // Apple counts ct= campaigns only together with the provider token pt= (shows in App Store Connect → Analytics → Campaigns)
+  const appleUrl = `${APPLE_BASE_URL}?pt=128523265&ct=${source}&mt=8`
 
   // Play Console's UTM report needs both utm_source and utm_campaign
   const googleUrl = `${GOOGLE_BASE_URL}&utm_source=${source}&utm_medium=web&utm_campaign=home`
